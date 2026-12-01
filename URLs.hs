@@ -605,6 +605,7 @@ nvidiaUrls = fromList [
     dr64WithArm             "615.78.08" 280299 280301,
     dr64WithArm             "620.70.06" 283867 283866,
     dr64WithArm             "620.73.04" 285520 285518,
+    dr64WithArm             "620.85.02" 289118 289116,
     nvidia "x86"            "71.86.04",
     nvidia "x86"            "71.86.09",
     nvidia "ia32"           "71.86.11",

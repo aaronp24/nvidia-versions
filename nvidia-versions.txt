@@ -9,7 +9,7 @@
 #
 # branch maturity version
 current beta 595.45.04
-current long-lived-branch-release 620.73.04
+current long-lived-branch-release 620.85.02
 current official 615.78.08
 580 official 580.196.11
 470 official 470.239.06
